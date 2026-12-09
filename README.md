@@ -2,8 +2,7 @@
 
 <b> Socials: </b> <br>
 GitHub https://github.com/kelpy13/ <br>
-Twitter https://twitter.com/kelpiees <br>
+Twitter https://twitter.com/0xke1pie <br>
 TG https://t.me/kelpiess <br>
 Discord ke1pie <br>
 Amigo
-Web3
